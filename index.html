@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para Pietra 💛💜💖</title>
+
+  <!-- Fontes de Grafite / Pixo e Texto -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Poppins:wght@300;400;600;700&family=Rubik+Wet+Paint&family=Sedgwick+Ave+Display&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Canvas de Partículas, Corações e Efeitos Interativos -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Marcas d'água de Grafite no Fundo -->
+  <div class="graffiti-watermarks" aria-hidden="true">
+    <span class="wm wm-1">PIETRA</span>
+    <span class="wm wm-2">PIETRA</span>
+    <span class="wm wm-3">PIETRA</span>
+    <span class="wm wm-4">PIETRA</span>
+  </div>
+
+  <!-- Tela de Abertura (Intro) -->
+  <div id="intro-screen" class="intro-screen">
+    <div class="intro-hearts" aria-hidden="true">
+      <svg class="neon-heart nh-1" viewBox="0 0 100 100"><path d="M50 88 C20 65 5 45 5 28 C5 14 16 4 29 4 C38 4 46 9 50 17 C54 9 62 4 71 4 C84 4 95 14 95 28 C95 45 80 65 50 88 Z"/></svg>
+      <svg class="neon-heart nh-2" viewBox="0 0 100 100"><path d="M50 88 C20 65 5 45 5 28 C5 14 16 4 29 4 C38 4 46 9 50 17 C54 9 62 4 71 4 C84 4 95 14 95 28 C95 45 80 65 50 88 Z"/></svg>
+      <svg class="neon-heart nh-3" viewBox="0 0 100 100"><path d="M50 88 C20 65 5 45 5 28 C5 14 16 4 29 4 C38 4 46 9 50 17 C54 9 62 4 71 4 C84 4 95 14 95 28 C95 45 80 65 50 88 Z"/></svg>
+    </div>
+
+    <p class="intro-tag">UM RECADO ESPECIAL PARA</p>
+    <h1 class="graffiti-title intro-title">PIETRA</h1>
+    <button id="open-btn" class="rgb-btn pulse-btn">Abrir Declaração 💖</button>
+  </div>
+
+  <!-- Conteúdo Principal -->
+  <main id="main-content" class="container hidden">
+
+    <!-- Cabeçalho com Grafite + Tinta Escorrendo -->
+    <header class="hero">
+      <div class="hero-heart-wrap" aria-hidden="true">
+        <svg class="hero-heart" viewBox="0 0 120 110">
+          <defs>
+            <linearGradient id="rgbGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="rgb(255, 223, 0)" />
+              <stop offset="50%" stop-color="rgb(236, 72, 153)" />
+              <stop offset="100%" stop-color="rgb(168, 85, 247)" />
+            </linearGradient>
+          </defs>
+          <path d="M60 100 C25 74 8 50 8 30 C8 14 21 3 36 3 C46 3 55 9 60 19 C65 9 74 3 84 3 C99 3 112 14 112 30 C112 50 95 74 60 100 Z" fill="none" stroke="url(#rgbGrad)" stroke-width="5" stroke-linejoin="round"/>
+        </svg>
+      </div>
+
+      <h1 class="graffiti-title">PIETRA</h1>
+
+      <!-- Efeito de Tinta Escorrendo -->
+      <svg class="paint-drips" viewBox="0 0 360 40" preserveAspectRatio="none" aria-hidden="true">
+        <path class="drip d1" d="M40 0 Q45 25 40 35 Q35 25 40 0 Z" />
+        <path class="drip d2" d="M110 0 Q117 20 110 28 Q103 20 110 0 Z" />
+        <path class="drip d3" d="M180 0 Q186 30 180 39 Q174 30 180 0 Z" />
+        <path class="drip d4" d="M255 0 Q261 18 255 24 Q249 18 255 0 Z" />
+        <path class="drip d5" d="M315 0 Q320 26 315 34 Q310 26 315 0 Z" />
+      </svg>
+
+      <p class="subtitle">Para a mulher mais linda deste mundo</p>
+    </header>
+
+    <!-- Cards da Declaração -->
+    <section class="cards">
+      <article class="card reveal">
+        <div class="card-inner">
+          <span class="card-icon"></span>
+          <p>
+            A primeira vez que eu tentei, você recusou. A segunda, eu nem tentei direito, já sabia que a resposta era não. Mas vi que você valia a pena demais e, um dia de cada vez, fui aprendendo a te amar mais.
+          </p>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-inner">
+          <span class="card-icon"></span>
+          <p>
+            Meu amor, é um fato que eu quero você bem perto de mim, porque, com você longe, eu enxergo meu fim. Os medos que eu tinha antes foi você quem tirou de mim.
+          </p>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-inner">
+          <span class="card-icon"></span>
+          <p>
+            Se você pede um beijo, eu te dou carinho. Quando pede um cheiro, eu vou no seu ouvido. Quando você solta esse sorriso, eu perco o meu juízo.
+          </p>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-inner">
+          <span class="card-icon"></span>
+          <p>
+            Para mim, você pode estar de roupa larga, de salto alto, de pijama ou de vestido, que ainda continua sendo a mulher mais linda deste mundo.
+          </p>
+        </div>
+      </article>
+
+      <article class="card reveal highlight">
+        <div class="card-inner">
+          <span class="card-icon"></span>
+          <p>
+            Eu quero que você saiba que meu coração é seu. E, se fosse um crime te amar, eu já estaria preso. Ou melhor, me condena à prisão perpétua, porque até o fim da vida eu quero te amar.
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <!-- Botão Final -->
+    <footer class="footer reveal">
+      <button id="celebrate-btn" class="rgb-btn">Eu te amo, Pietra! 🎆</button>
+    </footer>
+  </main>
+
+  <!-- Modal de Celebração -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <h2 class="graffiti-title modal-title">PIETRA</h2>
+      <p class="modal-text">
+       <h2>Culpado por te amar!</h2> 
+        Prisão perpétua ao seu lado é o meu maior sonho. 💛💜💖<br />
+        <strong>Eu te amo hoje, amanhã e para sempre!</strong>
+      </p>
+      <button id="close-modal" class="rgb-btn">Fechar ❤️</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
